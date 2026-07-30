@@ -2,7 +2,7 @@ window.Transpost = window.Transpost || {};
 
 window.Transpost.dictionary = {
     fr: {
-        "hero.title": "Réservez votre place. Même à l'avant. Enfin.",
+        "hero.title": "Réserver votre siège! Enfin.",
         "hero.subtitle": "Bus, taxis, covoiturage et colis — un seul endroit pour voyager et envoyer partout au Sénégal.",
         "hero.price_badge": "Dakar → Saint-Louis dès 4 000 FCFA · Paiement Wave, Orange Money ou carte",
         
