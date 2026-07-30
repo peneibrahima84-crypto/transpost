@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transpost - Réservez votre place au Sénégal</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <i class="ph-fill ph-bus"></i>
+                <span>Transpost</span>
+            </div>
+            <div class="lang-toggle">
+                <button id="lang-fr" class="lang-btn active" data-lang="fr">FR</button>
+                <button id="lang-wo" class="lang-btn" data-lang="wo">WO</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-container">
+            <h1 data-i18n="hero.title">Réservez votre place. Même à l'avant. Enfin.</h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">Bus, taxis, covoiturage et colis — un seul endroit pour voyager et envoyer partout au Sénégal.</p>
+            
+            <div class="hero-badges">
+                <div class="badge-price" data-i18n="hero.price_badge">Dakar → Saint-Louis dès 4 000 FCFA · Paiement Wave, Orange Money ou carte</div>
+                <div class="payment-logos">
+                    <!-- Placeholder pour les logos -->
+                    <span class="pay-logo wave">Wave</span>
+                    <span class="pay-logo orange">OM</span>
+                    <i class="ph ph-credit-card"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tabs Navigation -->
+        <div class="container search-container">
+            <div class="tabs-nav">
+                <button class="tab-btn active" data-tab="bus">
+                    <i class="ph-fill ph-bus"></i>
+                    <span data-i18n="tabs.bus">Choisir mon siège</span>
+                </button>
+                <button class="tab-btn" data-tab="taxi">
+                    <i class="ph-fill ph-car-profile"></i>
+                    <span data-i18n="tabs.taxi">Trouver un départ</span>
+                </button>
+                <button class="tab-btn" data-tab="covoiturage">
+                    <i class="ph-fill ph-car"></i>
+                    <span data-i18n="tabs.covoiturage">Trouver un trajet</span>
+                </button>
+                <button class="tab-btn" data-tab="colis">
+                    <i class="ph-fill ph-package"></i>
+                    <span data-i18n="tabs.colis">Envoyer un colis</span>
+                </button>
+            </div>
+
+            <!-- Tab Contents -->
+            <div class="tab-content-wrapper">
+                <!-- Les modules JS injecteront leur HTML ici -->
+                <div id="module-container" class="module-container">
+                    <!-- Loading state -->
+                    <div class="loading">Chargement...</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reassurance Section -->
+    <section class="reassurance">
+        <div class="container reassurance-grid">
+            <div class="reassurance-card">
+                <i class="ph-fill ph-shield-check"></i>
+                <h3 data-i18n="reassurance.drivers">Chauffeurs vérifiés</h3>
+            </div>
+            <div class="reassurance-card">
+                <i class="ph-fill ph-handshake"></i>
+                <h3 data-i18n="reassurance.partners">Partenaires officiels</h3>
+            </div>
+            <div class="reassurance-card">
+                <i class="ph-fill ph-star"></i>
+                <h3 data-i18n="reassurance.reviews">Avis clients réels</h3>
+            </div>
+            <div class="reassurance-card">
+                <i class="ph-fill ph-whatsapp-logo"></i>
+                <h3 data-i18n="reassurance.support">Support WhatsApp 7j/7</h3>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Transpost - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="src/i18n.js"></script>
+    <script src="src/modules/bus.js"></script>
+    <script src="src/modules/taxi.js"></script>
+    <script src="src/modules/covoiturage.js"></script>
+    <script src="src/modules/colis.js"></script>
+    <script src="src/tabs.js"></script>
+    <script src="src/main.js"></script>
+</body>
+</html>
